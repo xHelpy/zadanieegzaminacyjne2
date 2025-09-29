@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage BackgroundColor="#FFF8DC" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="egzaminacyjne2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+
+            <Label
+                Text=""
+                x:Name="ColorBox"
+                WidthRequest="900"
+                HeightRequest="200"
+                BackgroundColor="Black"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Text="Dobierz kolor suwakami i zapisz przycisiem"></Label>
+            <HorizontalStackLayout HorizontalOptions="Center" >
+                <Label  Text="R" ></Label>
+                <Slider x:Name="colorR" ValueChanged="Slider_ValueChanged" WidthRequest="1000" Maximum="255" Minimum="0"></Slider>
+                <Label Text="255"></Label>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center" >
+                <Label  Text="G"></Label>
+                <Slider x:Name="colorG" ValueChanged="Slider_ValueChanged_1" WidthRequest="1000" Maximum="255" Minimum="0"></Slider>
+                <Label Text="255"></Label>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center" >
+                <Label  Text="B"></Label>
+                <Slider x:Name="colorB"  ValueChanged="Slider_ValueChanged_2" WidthRequest="1000" Maximum="255" Minimum="0"></Slider>
+                <Label Text="255"></Label>
+            </HorizontalStackLayout>
+            <Label>Wartość: </Label>
+            
+            <Label>Kolor:</Label>
+            <Button  Text="Pobierz" Clicked="Pobierz_Clicked" BackgroundColor="#CD853F" x:Name="Pobierz"></Button>
+            <Entry BackgroundColor="White" Text="255,255,255" x:Name="Zwrocona"></Entry>
+
+        </VerticalStackLayout>
+        
+    </ScrollView>
+
+</ContentPage>
